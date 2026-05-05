@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anant Jain - Portfolio</title>
+    <meta name="description" content="Portfolio of Anant Jain, Student Web Developer & Freelance Frontend Developer">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+</head>
+<body>
+
+    <!-- Interactive Particle Background -->
+    <div id="tsparticles"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#" class="logo">AJ</a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-container">
+            <div class="profile-image-container">
+                <div class="glow-effect"></div>
+                <img src="https://ui-avatars.com/api/?name=Anant+Jain&background=6B46C1&color=fff&size=256" alt="Anant Jain" class="profile-img">
+            </div>
+            
+            <div class="hero-content">
+                <p class="greeting">Hello, I'm</p>
+                <h1 class="name">Anant Jain</h1>
+                <h2 class="title">Student Web Developer & Freelance Frontend Developer</h2>
+                <p class="bio">I'm a student web developer passionate about building clean, responsive, and user-friendly websites using modern web technologies.</p>
+                
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                    <a href="#" aria-label="Email"><i class="ph ph-envelope-simple"></i></a>
+                    <div class="scroll-down">
+                        <i class="ph ph-arrow-down"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Background decorative elements -->
+        <div class="bg-gradient bg-gradient-hero"></div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-header">
+            <p class="subtitle">Get To Know</p>
+            <h2 class="title">About Me</h2>
+        </div>
+        
+        <div class="about-container">
+            <div class="about-text">
+                <p>I'm a second-year undergraduate student at <strong>Jaypee Institute of Technology, Guna</strong>, passionate about web development and freelancing. My journey into web development started with curiosity and has evolved into a dedicated pursuit of creating beautiful, functional websites.</p>
+                <p>I believe in continuous learning and improving my skills through real-world projects and hands-on experience. Every project is an opportunity to push my boundaries and deliver exceptional value to my clients.</p>
+                <p>When I'm not coding, you'll find me exploring new web technologies, contributing to open-source projects, or helping fellow developers in the community.</p>
+                
+                <a href="#contact" class="btn-text">Let's work together <i class="ph ph-arrow-right"></i></a>
+            </div>
+            
+            <div class="about-stats">
+                <div class="stat-card">
+                    <i class="ph ph-briefcase"></i>
+                    <h3>2+</h3>
+                    <p>Years Freelancing</p>
+                </div>
+                <div class="stat-card">
+                    <i class="ph ph-code"></i>
+                    <h3>10+</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-card">
+                    <i class="ph ph-graduation-cap"></i>
+                    <h3>2nd</h3>
+                    <p>Year Student</p>
+                </div>
+                <div class="stat-card">
+                    <i class="ph ph-rocket"></i>
+                    <h3>100%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="section-header">
+            <p class="subtitle">What I Offer</p>
+            <h2 class="title">My Services</h2>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon"><i class="ph ph-palette"></i></div>
+                <h3>Web Design</h3>
+                <p>Creating visually appealing and intuitive designs that capture your brand essence and engage visitors.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="ph ph-code-block"></i></div>
+                <h3>Frontend Development</h3>
+                <p>Building responsive, fast, and interactive web applications using modern technologies and best practices.</p>
+            </div>
+            <div class="service-card highlighted">
+                <div class="service-icon"><i class="ph ph-device-mobile"></i></div>
+                <h3>Responsive Development</h3>
+                <p>Ensuring your website looks and works perfectly across all devices, from mobile to desktop.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="ph ph-gear"></i></div>
+                <h3>Website Maintenance</h3>
+                <p>Keeping your website up-to-date, secure, and running smoothly with regular maintenance and support.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="ph ph-layout"></i></div>
+                <h3>UI/UX Design</h3>
+                <p>Designing user-friendly interfaces that provide intuitive navigation and enhance user satisfaction.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="ph ph-lightning"></i></div>
+                <h3>Performance Optimization</h3>
+                <p>Improving website speed and performance for a better user experience and higher search rankings.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="section-header">
+            <p class="subtitle">What I Know</p>
+            <h2 class="title">Skills & Technologies</h2>
+        </div>
+        
+        <div class="skills-container">
+            <div class="skills-technical">
+                <h3 class="skills-title">Technical Skills</h3>
+                
+                <div class="skill-bar-container">
+                    <div class="skill-info">
+                        <span>HTML</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-progress" style="--progress: 95%; background-color: #ff5722;"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-bar-container">
+                    <div class="skill-info">
+                        <span>CSS</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-progress" style="--progress: 90%; background-color: #2196f3;"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-bar-container">
+                    <div class="skill-info">
+                        <span>JavaScript</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-progress" style="--progress: 85%; background-color: #ffc107;"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-bar-container">
+                    <div class="skill-info">
+                        <span>Responsive Design</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-progress" style="--progress: 90%; background-color: #7b61ff;"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-bar-container">
+                    <div class="skill-info">
+                        <span>Frontend Development</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-progress" style="--progress: 85%; background-color: #00c853;"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skills-tools">
+                <h3 class="skills-title">Tools & Technologies</h3>
+                <div class="tags">
+                    <span class="tag">React</span>
+                    <span class="tag">Tailwind CSS</span>
+                    <span class="tag">Git</span>
+                    <span class="tag">VS Code</span>
+                    <span class="tag">Figma</span>
+                    <span class="tag">Bootstrap</span>
+                </div>
+                
+                <div class="continuous-learner-card">
+                    <h4>Continuous Learner</h4>
+                    <p>I'm constantly expanding my skill set by learning new technologies and best practices. Currently exploring React ecosystem, TypeScript, and modern CSS frameworks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="section-header">
+            <p class="subtitle">My Work</p>
+            <h2 class="title">Academic & Freelance Projects</h2>
+            <p class="section-desc">Here are some of my recent and upcoming projects. I'm constantly working on new ideas and expanding my portfolio.</p>
+        </div>
+        
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-header">
+                    <i class="ph ph-folder icon-folder"></i>
+                    <div class="project-links">
+                        <a href="#"><i class="ph ph-github-logo"></i></a>
+                        <a href="#"><i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-title-wrapper">
+                        <h3>Portfolio Website</h3>
+                        <span class="badge badge-green">In Progress</span>
+                    </div>
+                    <p>A modern, responsive portfolio website built with React and Tailwind CSS featuring smooth animations.</p>
+                </div>
+                <div class="project-footer">
+                    <span>React</span>
+                    <span>Tailwind CSS</span>
+                    <span>TypeScript</span>
+                </div>
+            </div>
+            
+            <div class="project-card highlighted-project">
+                <div class="project-header">
+                    <i class="ph ph-folder icon-folder"></i>
+                    <div class="project-links">
+                        <a href="#"><i class="ph ph-github-logo"></i></a>
+                        <a href="#"><i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-title-wrapper">
+                        <h3>E-commerce Landing Page</h3>
+                        <span class="badge badge-yellow">Coming Soon</span>
+                    </div>
+                    <p>Clean and conversion-focused landing page design for an e-commerce client.</p>
+                </div>
+                <div class="project-footer">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-header">
+                    <i class="ph ph-folder icon-folder"></i>
+                    <div class="project-links">
+                        <a href="#"><i class="ph ph-github-logo"></i></a>
+                        <a href="#"><i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-title-wrapper">
+                        <h3>Business Website</h3>
+                        <span class="badge badge-yellow">Coming Soon</span>
+                    </div>
+                    <p>Professional business website with modern design and responsive layout.</p>
+                </div>
+                <div class="project-footer">
+                    <span>React</span>
+                    <span>CSS</span>
+                    <span>Responsive</span>
+                </div>
+            </div>
+        </div>
+        <p class="more-projects">More projects coming soon! Stay tuned for updates.</p>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section">
+        <div class="section-content">
+            <div class="section-header">
+                <span class="subtitle">Testimonials</span>
+                <h2 class="title">Client <span class="highlight">Reviews</span></h2>
+                <p>See what people are saying, and leave your own review below!</p>
+            </div>
+            
+            <div class="reviews-container">
+                <!-- Display Reviews -->
+                <div class="reviews-list" id="reviewsList">
+                    <!-- Placeholder Review 1 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <i class="ph-fill ph-user-circle"></i>
+                            <div>
+                                <h4>Alex Developer</h4>
+                                <div class="stars">
+                                    <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="review-text">"Anant built an incredible, highly aesthetic portfolio for me. The attention to detail and modern animations are top-notch!"</p>
+                    </div>
+                    <!-- New reviews will be injected here by Firebase -->
+                </div>
+
+                <!-- Submit Review Form -->
+                <div class="review-submit-card">
+                    <h3>Leave a Review</h3>
+                    <form id="reviewForm" onsubmit="submitReview(event)">
+                        <div class="form-group">
+                            <input type="text" id="reviewerName" placeholder="Your Name" required>
+                        </div>
+                        <div class="star-rating-select" id="starRatingSelect">
+                            <i class="ph ph-star" data-rating="1"></i>
+                            <i class="ph ph-star" data-rating="2"></i>
+                            <i class="ph ph-star" data-rating="3"></i>
+                            <i class="ph ph-star" data-rating="4"></i>
+                            <i class="ph ph-star" data-rating="5"></i>
+                        </div>
+                        <input type="hidden" id="selectedRating" value="0" required>
+                        <textarea id="reviewerMessage" placeholder="Your Message" rows="3" required></textarea>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            Submit Review
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="section-content">
+            <div class="section-header">
+                <span class="subtitle">Get In Touch</span>
+                <h2 class="title">Contact <span class="highlight">Me</span></h2>
+                <p>Feel free to reach out for collaborations, freelance projects, or just to say hi!</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <i class="ph ph-envelope-simple"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:jainanant@example.com" class="contact-link">jainanant@example.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="ph ph-map-pin"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>India</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="ph ph-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+919876543210" class="contact-link">+91 98765 43210</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Set action to Formspree for automatic emails -->
+                <form class="contact-form" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <input type="text" placeholder="Subject" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        Send Message <i class="ph ph-paper-plane-right"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
